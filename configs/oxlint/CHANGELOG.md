@@ -1,5 +1,11 @@
 # @m-social/oxlint-config
 
+## 0.11.0
+
+### Minor Changes
+
+- [#70](https://github.com/m-social/frontend-configs/pull/70) [`fa8a7d8`](https://github.com/m-social/frontend-configs/commit/fa8a7d899bb65d279412232992dc3770f08a475d) - ✨ add `@typescript-eslint/switch-exhaustiveness-check` to the TypeScript config: a `switch` over a union has to handle every member, and a `default` branch does not count, so a member added to the union (for example, a new value in a generated API contract) fails the lint instead of falling through to `default` unnoticed
+
 ## 0.10.0
 
 ### Minor Changes
