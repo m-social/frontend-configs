@@ -43,6 +43,7 @@ export default defineConfig({
 		"@typescript-eslint/prefer-promise-reject-errors": "error",
 		"@typescript-eslint/require-await": "error",
 		"@typescript-eslint/restrict-plus-operands": "error",
+		"@typescript-eslint/switch-exhaustiveness-check": "error",
 		// #endregion
 
 		// #region overrides
